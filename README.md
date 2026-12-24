@@ -69,7 +69,7 @@ It also checks for eight kinds of threat, from hidden instructions to code that 
 
 It's a set of instructions your AI follows, not a lock, so it can miss something, and a smaller model is likelier to. It doesn't run the skill or watch what it does, and a clever enough attack can get past any reader. The verdict covers the copy you gave it on the day, so check every update too. For anything near your money, passwords or customer details, try the skill on a spare account first.
 
-Found a way past it? [Open an issue](https://github.com/EvolutionUnleashed/skill-sentinel/issues). The compiled-file check is here because [Liran Neduva](https://github.com/nedlir) reported it.
+Found a way past it? [Open an issue](https://github.com/EvolutionUnleashed/skill-sentinel/issues). The compiled-file check is here because Liran Neduva reported it.
 
 ---
 
