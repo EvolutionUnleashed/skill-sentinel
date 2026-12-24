@@ -6,7 +6,7 @@ It reads every file in a skill, including the code most people never open, and n
 
 It's one file with no code in it, so you can read the whole thing yourself before you trust it.
 
-Version 3.0, 23 December 2026. [Release notes and test results](https://github.com/EvolutionUnleashed/skill-sentinel/releases/tag/v3.0.0).
+Version 3.1, 23 December 2026. [Release notes and test results](https://github.com/EvolutionUnleashed/skill-sentinel/releases/tag/v3.1.0).
 
 ## Get it
 
